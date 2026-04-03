@@ -1,0 +1,23 @@
+{
+  "version": "1",
+  "skill": "replace-me",
+  "cases": [
+    {
+      "id": "happy-path",
+      "prompt": "Replace this with a realistic user request that should trigger the skill.",
+      "expected_behavior": [
+        "The skill triggers.",
+        "The output follows the documented workflow.",
+        "Missing information is called out explicitly."
+      ]
+    },
+    {
+      "id": "edge-case",
+      "prompt": "Replace this with a borderline or incomplete user request.",
+      "expected_behavior": [
+        "The skill either triggers correctly or explains why it should not.",
+        "The output does not invent missing facts."
+      ]
+    }
+  ]
+}

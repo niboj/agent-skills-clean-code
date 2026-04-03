@@ -1,0 +1,4 @@
+interface:
+  display_name: "Concevoir tests"
+  short_description: "Créer des tests unitaires lisibles et robustes"
+  default_prompt: "Concevoir ou refactoriser des tests unitaires selon les principes FIRST et la lisibilité."

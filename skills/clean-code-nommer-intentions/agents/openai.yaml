@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nommer intentions"
+  short_description: "Nommer clairement variables, fonctions, classes"
+  default_prompt: "Appliquer les règles de nommage clean code et proposer des renommages sûrs."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Découper fonctions"
+  short_description: "Réduire taille et responsabilité des fonctions"
+  default_prompt: "Refactoriser des fonctions pour qu'elles fassent une seule chose avec une abstraction cohérente."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gérer erreurs"
+  short_description: "Gérer exceptions et flux d'erreur proprement"
+  default_prompt: "Refondre la gestion d'erreurs: exceptions explicites, contexte utile, suppression des codes de retour ambigus."

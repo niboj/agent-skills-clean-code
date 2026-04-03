@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rédiger commentaires"
+  short_description: "Conserver des commentaires utiles et supprimer le bruit"
+  default_prompt: "Améliorer les commentaires: garder les indispensables, remplacer le reste par du code plus clair."

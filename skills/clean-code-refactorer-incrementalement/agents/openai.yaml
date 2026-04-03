@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refactoriser incrémentalement"
+  short_description: "Refactoriser par petits pas sécurisés par tests"
+  default_prompt: "Conduire un refactoring incrémental avec petits commits logiques et filet de tests."

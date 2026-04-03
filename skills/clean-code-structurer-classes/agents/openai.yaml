@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structurer classes"
+  short_description: "Appliquer SRP, cohésion et encapsulation"
+  default_prompt: "Refactoriser une classe pour renforcer la cohésion, l'encapsulation et la responsabilité unique."

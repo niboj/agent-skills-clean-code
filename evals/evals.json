@@ -1,0 +1,36 @@
+{
+  "version": "1",
+  "suite": "clean-code-repository-examples",
+  "cases": [
+    {
+      "id": "rename-ambiguous-identifiers",
+      "target_skill": "clean-code-nommer-intentions",
+      "prompt": "Le service contient des variables comme data, tmpResult et mgr. Je veux des renommages coherents sans changer le comportement.",
+      "expected_behavior": [
+        "Identifies ambiguous or misleading names.",
+        "Proposes intention-revealing renames.",
+        "Preserves behavioral safety during renaming."
+      ]
+    },
+    {
+      "id": "split-mixed-function",
+      "target_skill": "clean-code-decouper-fonctions",
+      "prompt": "Cette methode valide l entree, appelle la base de donnees, applique des regles metier et construit la reponse HTTP. Je veux la refactoriser.",
+      "expected_behavior": [
+        "Detects multiple responsibilities in one function.",
+        "Proposes smaller functions at a consistent abstraction level.",
+        "Mentions validation through tests."
+      ]
+    },
+    {
+      "id": "improve-unit-tests",
+      "target_skill": "clean-code-concevoir-tests-unitaires",
+      "prompt": "Mes tests unitaires partagent un gros setup global, dependent de l ordre d execution et sont difficiles a lire.",
+      "expected_behavior": [
+        "Evaluates the suite with clean test principles.",
+        "Targets independence and readability.",
+        "Reduces setup noise and order coupling."
+      ]
+    }
+  ]
+}

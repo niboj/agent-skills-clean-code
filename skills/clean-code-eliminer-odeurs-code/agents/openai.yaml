@@ -1,0 +1,4 @@
+interface:
+  display_name: "Éliminer odeurs"
+  short_description: "Détecter et corriger les code smells"
+  default_prompt: "Analyser le code, identifier les odeurs majeures et proposer des corrections priorisées."
